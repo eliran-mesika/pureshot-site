@@ -1,5 +1,6 @@
 # PureShot Site Design Contract
 
+- Follow the shared MesikaLabs public-site family language in `/Users/eliranmesika/Repos/mesikalabs-site/docs/design-language-system.md` for typography, legal-page chrome, spacing, accessibility, and compliance posture.
 - Keep the site website-only. Do not modify the iOS app or app screenshots from this repo.
 - Use the current app icon for favicon, Apple touch icon, brand marks, and compact navigation.
 - Visual direction: Process Zero Lab. Lead with dark, premium camera surfaces and real live-capture images from the app, then use app screenshots as supporting technical proof.
