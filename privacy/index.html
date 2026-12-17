@@ -9,10 +9,12 @@
   <link rel="icon" href="../assets/pureshot-app-icon-192.png?v=20260531perf" type="image/png">
   <link rel="apple-touch-icon" href="../assets/pureshot-app-icon-192.png?v=20260531perf">
   <link rel="stylesheet" href="../assets/policy.css">
+  <link rel="stylesheet" href="/assets/accessibility.css">
 </head>
 <body>
+  <a class="access-skip" href="#content">Skip to content</a>
   <header class="site-header">
-    <a class="brand" href="../" aria-label="PureShot home">
+    <a class="brand" href="../">
       <img src="../assets/pureshot-app-icon-192.png?v=20260531perf" alt="" width="192" height="192">
       <span>PureShot<span>Process Zero Cam</span></span>
     </a>
@@ -25,7 +27,7 @@
     </nav>
   </header>
 
-  <main class="document">
+  <main id="content" tabindex="-1" class="document">
     <p class="eyebrow">Privacy</p>
     <h1>Privacy Policy</h1>
     <p class="lede">PureShot is built as a local camera utility. The free launch app does not collect personal data, does not track users, and does not upload captured media to a cloud service.</p>
@@ -63,7 +65,7 @@
     <nav aria-label="Footer">
       <a href="../support/">Support</a>
       <a href="mailto:privacy@mesikalabs.com">Privacy</a>
-      <a href="mailto:legal@mesikalabs.com">Legal</a>
+      <a href="mailto:legal@mesikalabs.com">Legal</a> <a class="access-link" href="/accessibility/">Accessibility statement</a>
     </nav>
   </footer>
 </body>
