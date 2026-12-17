@@ -42,9 +42,10 @@
     <link rel="alternate" hreflang="en" href="https://pureshot.mesikalabs.com/" />
     <link rel="alternate" hreflang="he" href="https://pureshot.mesikalabs.com/he/" />
     <link rel="alternate" hreflang="x-default" href="https://pureshot.mesikalabs.com/" />
-    <link rel="stylesheet" href="/assets/showroom/app.css" />
-    <script defer src="/assets/showroom/showcase.js"></script>
-    <link rel="stylesheet" href="/assets/accessibility.css">
+    <link rel="stylesheet" href="/assets/showroom/app.css?v=3" />
+    <script defer src="/assets/showroom/showcase.js?v=3"></script>
+    <link rel="stylesheet" href="/assets/accessibility.css?v=3">
+    <script defer src="/assets/preferences.js"></script>
   </head>
   <body class="pureshot" id="top">
     <a class="skip" href="#content">דילוג לתוכן</a>
@@ -59,6 +60,10 @@
       <nav aria-label="ראשי">
         <a class="wide" href="#screens">מסכים</a><a class="" href="/blog/">בלוג</a
         ><a class="" href="/support/">תמיכה</a><a class="locale" hreflang="en" lang="en" href="/">English</a>
+        <button id="access-open" type="button" hidden aria-haspopup="dialog">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.8"/><circle cx="12" cy="6.2" r="1.4" fill="currentColor" stroke="none"/><path d="M6 9l6 1 6-1m-6 1v4m-3 4 3-4 3 4"/></svg>
+          נגישות
+        </button>
       </nav>
     </header>
     <main id="content" tabindex="-1">
@@ -67,7 +72,7 @@
           <p class="product">
             <img src="/assets/showroom/icon.webp" alt="" width="48" height="48" /><bdi>PureShot</bdi>
           </p>
-          <h1 id="hero-title">האור המקורי. <span>בלי פילטרים.</span></h1>
+          <h1 id="hero-title"><span class="spoken">האור המקורי. בלי פילטרים.</span><span aria-hidden="true" class="visual">האור המקורי. <span>בלי פילטרים.</span></span></h1>
           <p class="lead">
             מכוונים חשיפה, מיקוד ואיזון לבן תוך כדי צילום. במכשירים נתמכים אפשר לצלם ב־RAW עם עיבוד מינימלי.
           </p>
